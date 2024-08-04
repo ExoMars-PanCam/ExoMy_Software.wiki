@@ -14,5 +14,16 @@ Click pair.
 
 That's it!!
 
+-- Testing and configuring controller
+run docker in dev mode with -d
 
+Ensure docker can find the controller with 
+ls /dev/input
+Should find something like jsX with X being a number. In my case it was 0
+
+next use jstest to ensure all buttons are recongnised by the controller
+sudo jstest /dev/input/js0
+
+Test all buttons to ensure working
+Ctrl+C to quit
 
